@@ -81,6 +81,7 @@ Getting work into the factory as tasks an agent can pick up.
 
 Hosted agents that take a task, work on it remotely, and come back with a pull request.
 
+- [Atlantic](https://getatlantic.ai) - Autonomous software factory that investigates bug and support tickets, writes patches, runs browser QA on video, and opens GitHub pull requests with review evidence. Proprietary.
 - [Claude Code on the web](https://code.claude.com/docs/en/claude-code-on-the-web) - Anthropic's cloud sessions for Claude Code, started from a browser, phone, desktop app, or terminal, with optional automatic fixes on pull requests. Proprietary.
 - [Codex Cloud](https://learn.chatgpt.com/docs/cloud) - OpenAI's hosted environment for running Codex tasks in parallel in the cloud and reviewing the results. Proprietary.
 - [Cursor Cloud Agents](https://cursor.com/docs/cloud-agent) - Cursor's agents that run in remote environments and connect to GitHub, GitLab, Slack, Linear, and other tools. Proprietary.
